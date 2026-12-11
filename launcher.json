@@ -1631,15 +1631,15 @@
   },
   "patch_notes_url": "https://raw.githubusercontent.com/AuroraSkylines/DAMIT-Releases/main/patch_notes.json",
   "launcher": {
-    "version": "1.1.0",
+    "version": "2.0.0",
     "files": [
       {
         "path": "DamItLauncher.exe",
-        "size": 114790272,
-        "sha256": "6c86ebfa80f89c6c0af92ee580d6523850efe10c9486efcc81228c24bfd36464",
-        "url": "https://raw.githubusercontent.com/AuroraSkylines/DAMIT-Releases/main/launcher/1.1.0/DamItLauncher.exe.gz",
-        "packed_size": 41763773,
-        "packed_sha256": "16f6510ce95cbc4e02004c0bdbaa152cc9af1ac84150ac57b249352f087fe1fb"
+        "size": 106269752,
+        "sha256": "6b1084af41ce8f00c9d3325f0e34494c61157a3af59733f8f71e265218f4960d",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/DAMIT-Releases/main/launcher/2.0.0/DamItLauncher.exe.gz",
+        "packed_size": 38494357,
+        "packed_sha256": "3c3b936c27d278d47a5d993c2335a5387b33585534694f5c0a885cdba6b5ed84"
       }
     ]
   }
